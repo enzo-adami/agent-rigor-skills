@@ -1,6 +1,6 @@
 # agent-rigor-skills
 
-Six skills that make coding and operations agents check effects before claiming them, separate observation from cause, stop looping, write files safely, and state their blind spots.
+These skills help coding and operations agents check effects before claiming them, separate observation from cause, stop looping, maintain shared files safely, and state their blind spots.
 
 | Skill | What it does |
 |---|---|
@@ -10,6 +10,7 @@ Six skills that make coding and operations agents check effects before claiming 
 | `anti-loop` | For long or multi-step tasks: fix the observable outcome, count progress against the outcome rather than the tool, pivot once, then deliver or hand over. |
 | `constraint-report` | End non-trivial analyses with a short block naming what was maximized, what was not examined, and the weakest evidence. |
 | `safe-file-write` | Inspect, act, verify when editing, copying or moving files: targeted edits, checksums, diffs, no blind overwrites. |
+| [`maintenance-hygiene`](skills/maintenance-hygiene/SKILL.md) | Preview cleanup, protect paused work, and verify quarantine and restore without guessing how much space was freed. |
 
 ## Install
 
